@@ -1,5 +1,3 @@
-Welcome to the fuzzy_succotash wiki!
-
 _Below is a list of modules, packages, and software needed for this project with steps on how to download and install each one._
 
 ### Ruby
