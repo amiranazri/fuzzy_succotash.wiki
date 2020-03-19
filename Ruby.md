@@ -12,3 +12,4 @@
 
 Throughout this project, we will be using Ruby and Embedded Ruby to build our game.
 
+Embedded Ruby (eRuby) is a tool which incorporates bits of Ruby code within other files, (i.e. HTML files like PHP, ASP, and JSP. 
