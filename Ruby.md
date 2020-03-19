@@ -8,7 +8,7 @@
 > * Interpreted like Perl, Python, Tcl/TK.
 > * Object-oriented like Smalltalk, Eiffel, Ada, Java.
 
--[Courtesy of TP](https://www.tutorialspoint.com/ruby-on-rails/rails-introduction.htm)
+-[VIA TP](https://www.tutorialspoint.com/ruby-on-rails/rails-introduction.htm)
 
 Throughout this project, we will be using Ruby and Embedded Ruby to build our game.
 
