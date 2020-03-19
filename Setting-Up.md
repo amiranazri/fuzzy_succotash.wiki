@@ -16,7 +16,8 @@ _Below is a list of modules, packages, and software needed for this project with
 	Installation: gem install gosu 
 
 ### Gosu - In case of the following error:
-![gosu_error](https://lh6.googleusercontent.com/ccMVtjOH81YG0DgJvQnEtBwD7cdyLWpZs9NBEBBkHvHXLBwYCazs7pxl9w9gwiHB3n8L2mzKl6rtDHYoywDg4LBs8kETiJCj26FEYGU) <br>
+![gosu_error](https://lh4.googleusercontent.com/Q34HBbPWhhqSawLj8OlDBiMgzDbbhSJXLCFdt9GxIDKBMQe1eCvrTOgk2iI_H4vvr0d2LYibjURwpMX4db5g4-Zh5TihrHgK8V-_SEs=s360) 
+<br>
 
 
 	Run:"brew install sdl2 libogg libvorbis" followed by, "gem install gosu"
