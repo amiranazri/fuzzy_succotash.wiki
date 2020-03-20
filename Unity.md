@@ -5,3 +5,13 @@ There are two main types of 3D rendering, and the key difference between the two
 * **Real-time**: Displaying an image on screen fast enough so that it looks like the scenes, which consist of multitudes of images, and thus to render it realistically.
 * **Offline** (AKA: pre-rendering): Frames are rendered to an image format, and the images are displayed later either as a still, or a sequence of images.
 
+## System requirements
+
+### OS: 
+Windows 7 SP1+, 8, 10, 64-bit versions only; Mac OS X 10.12+; Ubuntu 16.04, 18.04, and CentOS 7.
+
+### GPU: 
+Graphics card with DX10 (shader model 4.0) capabilities.
+
+**You can download Unity** [here](https://unity3d.com/get-unity/download)
+
