@@ -1,1 +1,1 @@
-<a href="https://imgur.com/mzohMHf"><img src="https://i.imgur.com/mzohMHf.gif" title="source: imgur.com" /></a>
+<a href="https://imgur.com/H5G3mrw"><img src="https://i.imgur.com/H5G3mrw.gif" title="source: imgur.com" /></a>
