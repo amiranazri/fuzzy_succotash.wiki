@@ -1,1 +1,1 @@
-![HI-YO!](https://i.imgur.com/mzohMHf.gifv)
+<a href="https://imgur.com/mzohMHf"><img src="https://i.imgur.com/mzohMHf.gif" title="source: imgur.com" /></a>
