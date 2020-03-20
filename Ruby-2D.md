@@ -8,4 +8,4 @@ Build the gem mentioned above, then you must run all automated tests using the r
 
 For example, if you wanted to run `game/test.rb` using the standard Ruby interpreter, MRI (CRuby), it would look like this:
 
-> rake game:int test
+`rake game:int test`
