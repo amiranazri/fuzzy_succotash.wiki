@@ -26,4 +26,7 @@ Ruby on Rails minimizes the website development time by 25-50% as compared to ot
 The developers also have access to various ready-made modules in third-party libraries. They can take dashboards, user authentication, and other standard and non-standard components from a ‘garage’ and integrate them into the product. The components can be reused, changes are easy, and iteration and experimentation are painless. Moreover, RoR offers an option of integrated testing in the process of coding. The developers don’t have to use external plugins or any testing tools. It saves both their time and efforts and the customers’ money.
 
 ### Easy code maintenance and updates
-Ruby on Rails is known for its stability and predictability. Modifying the existing code and adding new features to a site are easy. This is particularly valuable for long-term projects and startups. 
+Ruby on Rails is known for its stability and predictability. Modifying the existing code and adding new features to a site are easy. This is particularly valuable for long-term projects and startups.
+
+### Cost-effectiveness
+Ruby on Rails presents good saving opportunities. If your group is on a budget, you probably wish to avoid the licensing costs of conventional languages, especially if needed on various devices at different locations. RoR is free to use by an individual or a corporation. It can run on the free open-source Linux and works well with many free web servers and databases.
