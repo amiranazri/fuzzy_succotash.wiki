@@ -9,7 +9,8 @@ DRY encourages reducing the repetition of information within a system. This faci
 
 ## Benefits of DRY:
 
-### Simplicity: RoR leverages the advantages of the Ruby programming language. Its use of English-like syntax and common language feels so native and logical that some parts of the code read like English declarations.
+### Simplicity
+RoR leverages the advantages of the Ruby programming language. Its use of English-like syntax and common language feels so native and logical that some parts of the code read like English declarations.
 
 The simple and readable syntax enables Ruby developers to do more with less code. That readability also makes Ruby almost self-documenting. 
 
