@@ -9,7 +9,7 @@ DRY encourages reducing the repetition of information within a system. This faci
 
 ## Benefits of DRY:
 
-**Simplicity**: RoR leverages the advantages of the Ruby programming language. Its use of English-like syntax and common language feels so native and logical that some parts of the code read like English declarations.
+### Simplicity: RoR leverages the advantages of the Ruby programming language. Its use of English-like syntax and common language feels so native and logical that some parts of the code read like English declarations.
 
 The simple and readable syntax enables Ruby developers to do more with less code. That readability also makes Ruby almost self-documenting. 
 
@@ -19,7 +19,10 @@ The framework has built-in solutions to many problems that web developers common
 
 The framework’s set rules and patterns further facilitate the development of web applications. With its specific set standards, developers do not waste time searching for a proper structure of an application.
 
-**Faster development**
+### Faster development
 Ruby on Rails minimizes the website development time by 25-50% as compared to other popular web frameworks. Web development with Ruby on Rails is faster due to the object-orientation of Ruby, the lean code base, modular design, extensive open-source code developed by the Rails community, and a wide range of ready-to-use plugin solutions for feature development.
 
 The developers also have access to various ready-made modules in third-party libraries. They can take dashboards, user authentication, and other standard and non-standard components from a ‘garage’ and integrate them into the product. The components can be reused, changes are easy, and iteration and experimentation are painless. Moreover, RoR offers an option of integrated testing in the process of coding. The developers don’t have to use external plugins or any testing tools. It saves both their time and efforts and the customers’ money.
+
+### Easy code maintenance and updates
+Ruby on Rails is known for its stability and predictability. Modifying the existing code and adding new features to a site are easy. This is particularly valuable for long-term projects and startups. 
